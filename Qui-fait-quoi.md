@@ -1,3 +1,5 @@
+Cette page est la référence pour les rôles courants, la matrice RACI et « Où trouver quoi ». Les changements se discutent dans une issue ou une PR, puis sont reportés ici.
+
 ## L’équipe
 
 | Personne | Compte GitHub | Rôle principal |
@@ -33,7 +35,7 @@ La responsabilité A ne remplace jamais la review par une autre personne : une P
 | Décisions techniques | [ADR](https://github.com/Cromca/collaborative-notes-app/tree/main/docs/adr) | Décisions versionnées avec leurs conséquences |
 | Workflow Git, review, merge et documentation | [CONTRIBUTING](https://github.com/Cromca/collaborative-notes-app/blob/main/CONTRIBUTING.md) | Règles de contribution communes |
 | Propriétaires et reviewers par dossier | [CODEOWNERS](https://github.com/Cromca/collaborative-notes-app/blob/main/.github/CODEOWNERS) | Demandes de review automatiques par GitHub |
-| Rôles et RACI | Cette page Wiki ; [copie versionnée](https://github.com/Cromca/collaborative-notes-app/blob/main/docs/equipe.md) | Le Wiki présente l’organisation ; les évolutions sont relues en PR |
+| Rôles et RACI | Cette page Wiki ; [point d’entrée dans le dépôt](https://github.com/Cromca/collaborative-notes-app/blob/main/docs/equipe.md) | Le Wiki fait référence ; le dépôt y renvoie sans dupliquer la matrice |
 | Bugs et tâches | [Issues](https://github.com/Cromca/collaborative-notes-app/issues) | Assignation, contexte et suivi de résolution |
 | Discussion sur un changement | [Pull requests](https://github.com/Cromca/collaborative-notes-app/pulls) | Review attachée aux lignes modifiées |
 | Résultats des tests | [Actions](https://github.com/Cromca/collaborative-notes-app/actions) | Workflow Vérifications |
